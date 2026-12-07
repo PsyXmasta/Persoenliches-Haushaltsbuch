@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Persoenliches-Haushaltsbuch", "Persoenliches-Haushaltsbuch.csproj", "{BC1EA28E-0B6E-48C5-A971-384E36FF0903}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC1EA28E-0B6E-48C5-A971-384E36FF0903}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC1EA28E-0B6E-48C5-A971-384E36FF0903}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC1EA28E-0B6E-48C5-A971-384E36FF0903}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC1EA28E-0B6E-48C5-A971-384E36FF0903}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {68CD1E97-D8A3-430D-92AE-B137635A7934}
+	EndGlobalSection
+EndGlobal

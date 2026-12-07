@@ -1,0 +1,6 @@
+@Persoenliches_Haushaltsbuch_HostAddress = http://localhost:5276
+
+GET {{Persoenliches_Haushaltsbuch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
