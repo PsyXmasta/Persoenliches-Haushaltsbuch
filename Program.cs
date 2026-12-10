@@ -36,6 +36,9 @@ namespace Persoenliches_Haushaltsbuch
 
             app.UseHttpsRedirection();
 
+            app.UseDefaultFiles();
+            app.UseStaticFiles();
+
             app.UseAuthorization();
 
             app.MapControllers();

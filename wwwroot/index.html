@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persönliches Haushaltsbuch</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Persönliches Haushaltsbuch</h1>
+
+        <div class="dashboard">
+
+            <div class="karte">
+                <h3>Gesamte Einnahmen</h3>
+                <p id="gesamteEinnahmen">0,00 €</p>
+            </div>
+
+            <div class="karte">
+                <h3>Gesamte Ausgaben</h3>
+                <p id="gesamteAusgaben">0,00 €</p>
+            </div>
+
+            <div class="karte">
+                <h3>Kontostand</h3>
+                <p id="kontostand">0,00 €</p>
+            </div>
+
+        </div>
+
+        <div class="filter">
+
+            <label for="filterTyp">Typ filtern:</label>
+
+            <select id="filterTyp" onchange="ladeBuchungen()">
+                <option value="Alle">Alle</option>
+                <option value="Einnahme">Einnahmen</option>
+                <option value="Ausgabe">Ausgaben</option>
+            </select>
+
+        </div>
+
+        <div class="formular">
+            <h2>Neue Buchung</h2>
+
+            <input type="date" id="datum">
+
+            <input type="text"
+                   id="beschreibung"
+                   placeholder="Beschreibung">
+
+            <input type="number"
+                   id="betrag"
+                   placeholder="Betrag">
+
+            <input type="text"
+                   id="kategorie"
+                   placeholder="Kategorie">
+
+            <select id="typ">
+                <option value="Einnahme">Einnahme</option>
+                <option value="Ausgabe">Ausgabe</option>
+            </select>
+
+            <button onclick="buchungHinzufuegen()">
+                Buchung hinzufügen
+            </button>
+        </div>
+
+        <div class="liste">
+            <h2>Buchungen</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Datum</th>
+                        <th>Beschreibung</th>
+                        <th>Betrag</th>
+                        <th>Kategorie</th>
+                        <th>Typ</th>
+                        <th>Aktion</th>
+                    </tr>
+                </thead>
+
+                <tbody id="buchungenTable">
+                </tbody>
+
+            </table>
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
