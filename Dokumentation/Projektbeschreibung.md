@@ -74,6 +74,14 @@ Das folgende UML-Klassendiagramm zeigt die Struktur der Anwendung.
 
 ---
 
+## Screenshot der Anwendung
+
+Die folgende Abbildung zeigt die Benutzeroberfläche der Anwendung.
+
+![Screenshot der Anwendung](Screenshot.png)
+
+---
+
 ## Projektstruktur
 
 ```text
