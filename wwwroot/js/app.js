@@ -57,6 +57,10 @@ async function ladeBuchungen() {
                 ${buchung.typ}
             </td>
             <td>
+                <button onclick="buchungBearbeiten(${buchung.id})">
+                    Bearbeiten
+                </button>
+
                 <button class="loeschen-button"
                         onclick="buchungLoeschen(${buchung.id})">
                     Löschen
@@ -91,6 +95,34 @@ async function buchungHinzufuegen() {
     document.getElementById("betrag").value = "";
     document.getElementById("kategorie").value = "";
     document.getElementById("typ").value = "Einnahme";
+
+    ladeBuchungen();
+}
+
+async function buchungBearbeiten(id) {
+
+    const response = await fetch(`${apiUrl}/${id}`);
+
+    const buchung = await response.json();
+
+    const neueBeschreibung = prompt(
+        "Neue Beschreibung:",
+        buchung.beschreibung
+    );
+
+    if (neueBeschreibung === null) {
+        return;
+    }
+
+    buchung.beschreibung = neueBeschreibung;
+
+    await fetch(`${apiUrl}/${id}`, {
+        method: "PUT",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(buchung)
+    });
 
     ladeBuchungen();
 }
