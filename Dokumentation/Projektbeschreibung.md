@@ -68,9 +68,9 @@ Gesamtausgaben und Kontostand.
 
 ## UML-Klassendiagramm
 
-Das UML-Klassendiagramm befindet sich in der Datei:
+Das folgende UML-Klassendiagramm zeigt die Struktur der Anwendung.
 
-**Klassendiagramm.png**
+![UML-Klassendiagramm](Klassendiagramm.png)
 
 ---
 
